@@ -1,4 +1,4 @@
-# 스케줄리 · Scheduly
+# 스케줄리 (Scheduly)
 
 <img src="./src/assets/icon.png" alt="스케줄리 앱 아이콘" width="96" />
 
