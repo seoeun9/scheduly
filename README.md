@@ -43,3 +43,7 @@ src/components/    공통 UI 컴포넌트
 src/stores/        상태 관리
 src/navigation/    탭과 화면 이동 관리
 src/utils/         반복적으로 사용되는 함수
+```
+## 미리보기
+
+<img src="./src/assets/images/scheduly_preview.png" alt="스케줄리 미리보기" width="1000" />
